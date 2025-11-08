@@ -1,4 +1,4 @@
-#tar0185 Tres Rush CSCE3600.04 Minor 1 Bash script 10/23/25
+
 #!/bin/bash
 
 if [[ "$1" == "--debug" ]]; then #adding debug mode
